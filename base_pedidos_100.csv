@@ -1,0 +1,101 @@
+pedido_id,data_produto,categoria,cliente_id,cidade,canal,quantidade,preço_unitário,status
+1001,2026-01-02,Eletrônicos,501,São Paulo,Online,2,1500.00,Entregue
+1002,2026-01-03,Vestuário,502,Rio de Janeiro,Loja Física,3,89.90,Entregue
+1003,2026-01-04,Alimentos,503,Belo Horizonte,Marketplace,5,25.50,Pendente
+1004,2026-01-05,Móveis,504,Curitiba,Online,1,850.00,Cancelado
+1005,2026-01-06,Eletrônicos,505,Salvador,Marketplace,2,299.90,Entregue
+1006,2026-01-07,Esportes,506,Recife,Online,4,120.00,Enviado
+1007,2026-01-08,Beleza,507,Fortaleza,Loja Física,2,59.90,Entregue
+1008,2026-01-09,Informática,508,Goiânia,Online,1,3200.00,Entregue
+1009,2026-01-10,Vestuário,509,Santos,Marketplace,6,79.90,Pendente
+1010,2026-01-11,Alimentos,510,Manaus,Online,10,15.00,Entregue
+1011,2026-01-12,Eletrônicos,511,São Paulo,Marketplace,1,2500.00,Enviado
+1012,2026-01-13,Móveis,512,Curitiba,Loja Física,2,450.00,Entregue
+1013,2026-01-14,Beleza,513,Salvador,Online,3,89.90,Entregue
+1014,2026-01-15,Esportes,514,Recife,Marketplace,2,199.90,Cancelado
+1015,2026-01-16,Informática,515,Rio de Janeiro,Online,1,4500.00,Entregue
+1016,2026-01-17,Vestuário,516,Belo Horizonte,Loja Física,4,119.90,Enviado
+1017,2026-01-18,Alimentos,517,Fortaleza,Marketplace,8,22.50,Entregue
+1018,2026-01-19,Eletrônicos,518,Goiânia,Online,2,799.90,Pendente
+1019,2026-01-20,Móveis,519,Manaus,Marketplace,1,1200.00,Entregue
+1020,2026-01-21,Esportes,520,Santos,Online,3,149.90,Entregue
+1021,2026-01-22,Beleza,521,São Paulo,Loja Física,5,39.90,Entregue
+1022,2026-01-23,Informática,522,Curitiba,Marketplace,2,1899.00,Enviado
+1023,2026-01-24,Vestuário,523,Salvador,Online,3,99.90,Pendente
+1024,2026-01-25,Alimentos,524,Recife,Loja Física,12,12.50,Entregue
+1025,2026-01-26,Eletrônicos,525,Rio de Janeiro,Marketplace,1,1899.90,Cancelado
+1026,2026-01-27,Móveis,526,Belo Horizonte,Online,2,650.00,Entregue
+1027,2026-01-28,Esportes,527,Goiânia,Loja Física,4,89.90,Enviado
+1028,2026-01-29,Beleza,528,Manaus,Marketplace,3,129.90,Entregue
+1029,2026-01-30,Informática,529,Santos,Online,1,2800.00,Pendente
+1030,2026-01-31,Vestuário,530,Fortaleza,Marketplace,2,159.90,Entregue
+1031,2026-02-01,Alimentos,531,São Paulo,Online,6,18.90,Entregue
+1032,2026-02-02,Eletrônicos,532,Curitiba,Marketplace,2,950.00,Enviado
+1033,2026-02-03,Móveis,533,Rio de Janeiro,Loja Física,1,1450.00,Entregue
+1034,2026-02-04,Beleza,534,Recife,Online,4,69.90,Pendente
+1035,2026-02-05,Esportes,535,Belo Horizonte,Marketplace,3,249.90,Entregue
+1036,2026-02-06,Informática,536,Salvador,Online,1,3900.00,Cancelado
+1037,2026-02-07,Vestuário,537,Manaus,Loja Física,5,79.90,Entregue
+1038,2026-02-08,Alimentos,538,Goiânia,Marketplace,10,9.90,Enviado
+1039,2026-02-09,Eletrônicos,539,Santos,Online,2,599.90,Entregue
+1040,2026-02-10,Móveis,540,Fortaleza,Marketplace,1,980.00,Pendente
+1041,2026-02-11,Beleza,541,São Paulo,Online,3,149.90,Entregue
+1042,2026-02-12,Esportes,542,Rio de Janeiro,Loja Física,2,299.90,Entregue
+1043,2026-02-13,Informática,543,Curitiba,Marketplace,1,5200.00,Enviado
+1044,2026-02-14,Vestuário,544,Recife,Online,4,69.90,Entregue
+1045,2026-02-15,Alimentos,545,Salvador,Loja Física,8,14.90,Cancelado
+1046,2026-02-16,Eletrônicos,546,Belo Horizonte,Online,1,3200.00,Pendente
+1047,2026-02-17,Móveis,547,Goiânia,Marketplace,2,750.00,Entregue
+1048,2026-02-18,Beleza,548,Manaus,Online,5,49.90,Enviado
+1049,2026-02-19,Esportes,549,Fortaleza,Marketplace,3,179.90,Entregue
+1050,2026-02-20,Informática,550,Santos,Online,2,2100.00,Entregue
+1051,2026-02-21,Vestuário,551,São Paulo,Marketplace,6,89.90,Entregue
+1052,2026-02-22,Alimentos,552,Rio de Janeiro,Online,10,19.90,Pendente
+1053,2026-02-23,Eletrônicos,553,Curitiba,Loja Física,2,1299.90,Entregue
+1054,2026-02-24,Móveis,554,Salvador,Marketplace,1,1850.00,Enviado
+1055,2026-02-25,Beleza,555,Recife,Online,4,79.90,Entregue
+1056,2026-02-26,Esportes,556,Belo Horizonte,Loja Física,3,199.90,Cancelado
+1057,2026-02-27,Informática,557,Goiânia,Online,1,2750.00,Entregue
+1058,2026-02-28,Vestuário,558,Manaus,Marketplace,5,109.90,Enviado
+1059,2026-03-01,Alimentos,559,Fortaleza,Online,12,8.90,Entregue
+1060,2026-03-02,Eletrônicos,560,Santos,Marketplace,2,899.90,Pendente
+1061,2026-03-03,Móveis,561,São Paulo,Online,1,2200.00,Entregue
+1062,2026-03-04,Beleza,562,Curitiba,Loja Física,3,59.90,Enviado
+1063,2026-03-05,Esportes,563,Rio de Janeiro,Marketplace,4,139.90,Entregue
+1064,2026-03-06,Informática,564,Recife,Online,2,1650.00,Cancelado
+1065,2026-03-07,Vestuário,565,Salvador,Marketplace,3,129.90,Entregue
+1066,2026-03-08,Alimentos,566,Belo Horizonte,Loja Física,15,11.90,Entregue
+1067,2026-03-09,Eletrônicos,567,Goiânia,Online,1,4200.00,Enviado
+1068,2026-03-10,Móveis,568,Manaus,Marketplace,2,550.00,Pendente
+1069,2026-03-11,Beleza,569,Fortaleza,Online,4,99.90,Entregue
+1070,2026-03-12,Esportes,570,Santos,Loja Física,2,349.90,Entregue
+1071,2026-03-13,Informática,571,São Paulo,Marketplace,1,3100.00,Enviado
+1072,2026-03-14,Vestuário,572,Curitiba,Online,5,79.90,Entregue
+1073,2026-03-15,Alimentos,573,Rio de Janeiro,Marketplace,10,16.50,Cancelado
+1074,2026-03-16,Eletrônicos,574,Recife,Online,2,699.90,Entregue
+1075,2026-03-17,Móveis,575,Salvador,Loja Física,1,1350.00,Pendente
+1076,2026-03-18,Beleza,576,Belo Horizonte,Marketplace,6,39.90,Entregue
+1077,2026-03-19,Esportes,577,Goiânia,Online,3,229.90,Enviado
+1078,2026-03-20,Informática,578,Manaus,Marketplace,1,4800.00,Entregue
+1079,2026-03-21,Vestuário,579,Fortaleza,Loja Física,4,99.90,Entregue
+1080,2026-03-22,Alimentos,580,Santos,Online,8,21.90,Pendente
+1081,2026-03-23,Eletrônicos,581,São Paulo,Marketplace,1,1599.90,Entregue
+1082,2026-03-24,Móveis,582,Rio de Janeiro,Online,2,890.00,Enviado
+1083,2026-03-25,Beleza,583,Curitiba,Loja Física,3,119.90,Entregue
+1084,2026-03-26,Esportes,584,Salvador,Marketplace,5,89.90,Cancelado
+1085,2026-03-27,Informática,585,Recife,Online,1,3600.00,Entregue
+1086,2026-03-28,Vestuário,586,Belo Horizonte,Marketplace,2,149.90,Enviado
+1087,2026-03-29,Alimentos,587,Goiânia,Loja Física,12,13.90,Entregue
+1088,2026-03-30,Eletrônicos,588,Manaus,Online,2,1199.90,Pendente
+1089,2026-03-31,Móveis,589,Fortaleza,Marketplace,1,1750.00,Entregue
+1090,2026-04-01,Beleza,590,Santos,Online,4,69.90,Entregue
+1091,2026-04-02,Esportes,591,São Paulo,Loja Física,3,189.90,Enviado
+1092,2026-04-03,Informática,592,Rio de Janeiro,Marketplace,1,2900.00,Entregue
+1093,2026-04-04,Vestuário,593,Curitiba,Online,5,89.90,Pendente
+1094,2026-04-05,Alimentos,594,Salvador,Marketplace,10,17.90,Entregue
+1095,2026-04-06,Eletrônicos,595,Belo Horizonte,Online,2,2499.90,Cancelado
+1096,2026-04-07,Móveis,596,Recife,Loja Física,1,990.00,Entregue
+1097,2026-04-08,Beleza,597,Goiânia,Marketplace,3,79.90,Enviado
+1098,2026-04-09,Esportes,598,Manaus,Online,4,159.90,Entregue
+1099,2026-04-10,Informática,599,Fortaleza,Marketplace,1,5500.00,Pendente
+1100,2026-04-11,Vestuário,600,Santos,Online,2,119.90,Entregue
