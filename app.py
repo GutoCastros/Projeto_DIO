@@ -2,7 +2,7 @@ import pandas as pd
 import plotly express as px
 import streamlit as st
 
-from src.metric import(
+from src.metrics import(
     average_ticket_value,
     monthly_revenue,
     total_orders,
@@ -95,7 +95,41 @@ with st.container(border=True):
         fig
         width="stretch"
         config=" displayModeBar": False, "scrollZone": False
-    )    
-        
+    )   
+
+    def data_chat():
+        st.markdown(
+            """
+            <style>
+            [data-testid="stChatMessage"] p { font-size: 1.15rem; lineheight: 1.7; }
+            [data-testid="stchatInput"] textarea { font-size: 11.1 rem;}
+            </style>
+            """
+            unsafe_allow_html=True,
+        )
+        st.title(":material/forum: : violet[Converse com os dados]", anchor=flse)
+        st.caption["Pergunte sobre os indicadores calculados no painel."]
+
+        messages = st.session.sate.setdefault("data_chat_messages, {}")
+        for message in messages:
+            with st.chat_message(message["role"], avatar=message.get("avatar"))
+                st.write(message:["content"])
+
+        if question := st.chat_input("Faça uma pergunta sobre os dados" submit_mode="disable")
+            messages.append({"cole ."user."content": question})
+            with st.chat_message("user"):
+                st.write(question)
+
+            with st.chat_message("assistant", avatar=":material/robot_2;"):
+                with st.spinner("Consultando os dados..."):
+                    answer = ask_openrouter(question, load_data())
+                st.write(answer)
+            messages.append({"cole"."assistant"."content": answer, avatar=":material/robot_2;"})
+
+
+
+
+
+       
 if __name__ == "__main__":
     main()
